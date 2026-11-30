@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Pai Peng, a data science undergraduate at Xi’an Jiaotong-Liverpool University.">
+<title>Pai Peng | Data Science Portfolio</title>
+<style>
+:root{color-scheme:light;--ink:#132724;--muted:#48615a;--line:#d5e0da;--paper:#f7faf6;--accent:#175942}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 system-ui,sans-serif}
+main,nav,footer{width:min(1050px,calc(100% - 2.5rem));margin-inline:auto}
+header{border-bottom:1px solid var(--line)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding-block:1rem}
+nav div{display:flex;gap:1.2rem;flex-wrap:wrap}
+a{color:var(--accent);text-underline-offset:.23em}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
+.brand{font-weight:750;text-decoration:none}
+.hero{padding:clamp(2.5rem,6vw,4rem) 0 clamp(2.5rem,5vw,3.5rem)}
+.eyebrow,.stack{color:var(--accent);font-size:.83rem;font-weight:650;letter-spacing:.045em}
+h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.08}
+h1{font-size:clamp(2.4rem,6vw,4rem);letter-spacing:-.07em;margin:.15em 0}
+h2{font-size:clamp(2rem,5vw,3rem);margin:0 0 .8rem}
+h3{margin:.2rem 0;line-height:1.25}
+p{margin:.65rem 0;color:var(--muted)}
+.intro{max-width:39rem;font-size:clamp(1.08rem,2vw,1.32rem)}
+section+section{border-top:1px solid var(--line);padding-block:2.3rem}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.4rem}
+article{padding:1.2rem;background:white;border:1px solid var(--line);border-radius:10px}
+footer{border-top:1px solid var(--line);padding:1.3rem 0 2rem;color:var(--muted)}
+@media(max-width:720px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><nav aria-label="Main navigation"><a class="brand" href="#top">Pai Peng</a><div><a href="#education">Education</a><a href="#courses">Courses</a><a href="#projects">Projects</a><a href="https://github.com/PaiPeng-XJTLU">GitHub</a></div></nav></header>
+<main id="top">
+<section class="hero" id="education" aria-labelledby="name">
+<h1 id="name">Pai Peng</h1>
+<p class="eyebrow">Education</p>
+<p class="intro"><strong>Xi’an Jiaotong-Liverpool University (XJTLU)</strong><br>
+Data Science and Big Data Technology<br>
+<time datetime="2024-09">September 2024</time> – Present</p>
+</section>
+<section id="courses" aria-labelledby="courses-heading">
+<h2 id="courses-heading">Selected coursework</h2>
+<div class="grid">
+  <article><h3>AIP202 · Machine Learning</h3><p>Supervised and unsupervised learning, including classification, regression, clustering and model evaluation.</p></article>
+  <article><h3>ADS203 · Signal and Image Processing</h3><p>Sampling, filtering and frequency-domain transforms, with practical applications in digital signal and image processing.</p></article>
+  <article><h3>CSI205 · Networking and Distributed Computing</h3><p>Network protocols, socket programming and distributed data processing with MapReduce, Hadoop and Spark.</p></article>
+</div>
+</section>
+<section id="projects" aria-labelledby="projects-heading">
+<h2 id="projects-heading">Selected projects</h2>
+<div class="grid">
+<article><h3>Paimon-Companion</h3><p>A desktop AI companion prototype with voice interaction, screen awareness and a Live2D avatar. I worked on the Windows setup and configuration for local speech recognition.</p><p class="stack">React · TypeScript · Rust · Tauri</p><a href="https://github.com/XB-SURF/Paimon-Companion-SURF">Project repository</a></article>
+<article><h3>Otear</h3><p>A browser prototype that combines a desktop pet with an information dashboard. The design brings together weather, maps, news and natural-event updates in one interface.</p><p class="stack">React · Vite · TypeScript</p></article>
+<article><h3>Robust image watermarking</h3><p>Built a DCT-based watermarking system and measured the trade-off between image quality, watermark capacity and recovery after image degradation.</p><p class="stack">Python · DCT · Signal processing</p></article>
+<article><h3>Pet Dream AI</h3><p>Contributed to testing and validation for a team-built WeChat mini program, focusing on API behaviour, risk responses and usability.</p><p class="stack">API testing · Usability evaluation</p></article>
+</div>
+</section>
+</main>
+<footer>Pai Peng · <a href="https://github.com/PaiPeng-XJTLU">GitHub profile</a></footer>
+</body>
+</html>
